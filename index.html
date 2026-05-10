@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Computational Theory PYQs</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+color:#222;
+line-height:1.7;
+}
+
+header{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+padding:30px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+font-size:2.4rem;
+margin-bottom:10px;
+}
+
+.container{
+width:95%;
+max-width:1450px;
+margin:30px auto;
+}
+
+.search-box{
+text-align:center;
+margin-bottom:25px;
+}
+
+.search-box input{
+width:70%;
+padding:15px;
+border:none;
+border-radius:12px;
+font-size:16px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.module{
+background:white;
+margin-bottom:30px;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+}
+
+.module-title{
+background:#2a5298;
+color:white;
+padding:18px 25px;
+font-size:1.5rem;
+font-weight:bold;
+}
+
+.topic{
+padding:25px;
+border-bottom:1px solid #ddd;
+}
+
+.topic h3{
+color:#1e3c72;
+margin-bottom:15px;
+font-size:1.2rem;
+}
+
+.question{
+background:#f9fbff;
+padding:18px;
+margin-bottom:14px;
+border-left:5px solid #2a5298;
+border-radius:10px;
+transition:0.3s;
+}
+
+.question:hover{
+background:#eef4ff;
+transform:translateY(-2px);
+}
+
+.qno{
+font-weight:bold;
+color:#1e3c72;
+margin-bottom:8px;
+}
+
+.math{
+background:#eef3ff;
+padding:10px;
+margin-top:10px;
+border-radius:8px;
+font-family:Cambria;
+}
+
+.diagram{
+background:#eef3ff;
+padding:14px;
+margin-top:12px;
+border-left:5px solid #1e3c72;
+border-radius:8px;
+font-family:monospace;
+white-space:pre-wrap;
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#666;
+}
+
+@media(max-width:768px){
+
+.search-box input{
+width:95%;
+}
+
+header h1{
+font-size:1.7rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Computational Theory PYQs</h1>
+
+<p>Topic Wise Previous Year Questions • MU University</p>
+
+</header>
+
+<div class="container">
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Search Questions..." onkeyup="searchQuestions()">
+</div>
+
+<!-- MODULE 1 -->
+
+<div class="module">
+
+<div class="module-title">
+Module 1 — Regular Expressions & Regular Languages
+</div>
+
+<div class="topic">
+
+<h3>Regular Expressions</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Define Regular Expression and give regular expression for strings over {0,1} ending with 1 and having no substring 00.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Obtain RE such that:
+<div class="math">
+L(R) = { w | w ∈ {0,1}<sup>*</sup> }
+</div>
+with at most three zeros.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Write RE for all strings over {0,1} having no consecutive 1s.
+</div>
+
+<div class="question">
+<div class="qno">Q4.</div>
+Write RE for all strings over {0,1} containing sequence 011.
+</div>
+
+<div class="question">
+<div class="qno">Q5.</div>
+Write RE for strings over {a,b} whose length is multiple of 3.
+</div>
+
+<div class="question">
+<div class="qno">Q6.</div>
+Write RE for language having odd number of 1s.
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Pumping Lemma</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Explain Pumping Lemma and prove:
+<div class="math">
+L = { a<sup>m</sup>b<sup>m−1</sup> | m &gt; 0 }
+</div>
+is not regular.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Prove:
+<div class="math">
+L = { 0<sup>i</sup> | i is prime }
+</div>
+is not regular.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Explain Pumping Lemma for CFL and determine whether:
+<div class="math">
+L = { x<sup>n</sup>y<sup>n</sup>z<sup>n</sup> | n ≥ 1 }
+</div>
+is context free or not.
+</div>
+
+</div>
+
+</div>
+
+<!-- MODULE 2 -->
+
+<div class="module">
+
+<div class="module-title">
+Module 2 — Finite Automata
+</div>
+
+<div class="topic">
+
+<h3>DFA Design</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Design DFA ending with 100.
+<div class="diagram">
+→ q0 --1--> q1 --0--> q2 --0--> q3*
+</div>
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Design DFA ending with 10.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Design DFA containing even number of a’s.
+</div>
+
+<div class="question">
+<div class="qno">Q4.</div>
+Design DFA for binary numbers divisible by 5 excluding leading zeroes.
+</div>
+
+<div class="question">
+<div class="qno">Q5.</div>
+Design FSM for ternary numbers divisible by 5.
+</div>
+
+<div class="question">
+<div class="qno">Q6.</div>
+Design DFA corresponding to:
+<div class="math">
+(a+b)<sup>*</sup> aba (a+b)<sup>*</sup>
+</div>
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>NFA & ε-NFA</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Convert:
+<div class="math">
+(0+1)(10)<sup>*</sup>(0+1)
+</div>
+into ε-NFA and obtain DFA.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Construct NFA ending in aa and convert into DFA.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Construct NFA accepting 000 or 010 and convert into DFA.
+</div>
+
+<div class="question">
+<div class="qno">Q4.</div>
+Construct ε-NFA for:
+<div class="math">
+0<sup>*</sup>1<sup>*</sup>2<sup>*</sup>
+</div>
+and convert into DFA.
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Moore & Mealy Machine</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Construct Moore & Mealy Machine converting 100 into 101.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Construct Moore & Mealy Machine converting 101 into 111.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Design Moore Machine:
+<div class="math">
+Output A if input ends with 101 <br>
+Output B if input ends with 110 <br>
+Else output C
+</div>
+</div>
+
+<div class="question">
+<div class="qno">Q4.</div>
+Design Moore & Mealy Machine converting abb into aba.
+</div>
+
+</div>
+
+</div>
+
+<!-- MODULE 3 -->
+
+<div class="module">
+
+<div class="module-title">
+Module 3 — CFG & Grammars
+</div>
+
+<div class="topic">
+
+<h3>Chomsky Hierarchy</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Explain Chomsky Hierarchy.
+<div class="diagram">
+Type 0 → Unrestricted Grammar
+Type 1 → Context Sensitive Grammar
+Type 2 → Context Free Grammar
+Type 3 → Regular Grammar
+</div>
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Ambiguity & Parse Tree</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Check ambiguity:
+<div class="math">
+E → E+E | E*E | (E) | id
+</div>
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+For grammar:
+<div class="math">
+S → iCtS | iCtSeS | a <br>
+C → b
+</div>
+
+Find:
+<ul>
+<li>Leftmost Derivation</li>
+<li>Rightmost Derivation</li>
+<li>Parse Tree</li>
+<li>Check Ambiguity</li>
+</ul>
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>CNF & GNF</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Convert CFG into CNF:
+<div class="math">
+S → ASA | aB <br>
+A → B | S <br>
+B → b | ε
+</div>
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Convert CFG into GNF:
+<div class="math">
+S → AA | 0 <br>
+A → SS | 1
+</div>
+</div>
+
+</div>
+
+</div>
+
+<!-- MODULE 4 -->
+
+<div class="module">
+
+<div class="module-title">
+Module 4 — Pushdown Automata
+</div>
+
+<div class="topic">
+
+<h3>PDA Design</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Construct PDA accepting:
+<div class="math">
+L = { a<sup>2n</sup>b<sup>n</sup> | n ≥ 0 }
+</div>
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Design PDA for odd palindrome.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Design PDA for:
+<div class="math">
+L = { wcw<sup>R</sup> }
+</div>
+
+<div class="diagram">
+Push symbols onto stack
+Read middle character c
+Pop matching symbols
+Accept if stack empty
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MODULE 5 -->
+
+<div class="module">
+
+<div class="module-title">
+Module 5 — Turing Machine
+</div>
+
+<div class="topic">
+
+<h3>TM Design</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Construct TM for well formed parenthesis.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Design TM to add two unary numbers.
+</div>
+
+<div class="question">
+<div class="qno">Q3.</div>
+Design TM accepting:
+<div class="math">
+L = { 0<sup>n</sup>1<sup>n</sup> | n ≥ 1 }
+</div>
+</div>
+
+<div class="question">
+<div class="qno">Q4.</div>
+Construct TM accepting palindromes over Σ={a,b}.
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Theory Questions</h3>
+
+<div class="question">Explain Universal Turing Machine.</div>
+
+<div class="question">Explain Halting Problem.</div>
+
+<div class="question">Explain Variants of TM.</div>
+
+</div>
+
+</div>
+
+<!-- MODULE 6 -->
+
+<div class="module">
+
+<div class="module-title">
+Module 6 — Decidability & Computability
+</div>
+
+<div class="topic">
+
+<h3>Halting Problem</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Explain Halting Problem.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Write short note on Halting Problem in TM.
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Post Correspondence Problem</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Explain Post Correspondence Problem.
+</div>
+
+<div class="question">
+<div class="qno">Q2.</div>
+Write detailed note on PCP.
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Rice’s Theorem</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Explain Rice’s Theorem.
+</div>
+
+</div>
+
+<div class="topic">
+
+<h3>Recursive Languages</h3>
+
+<div class="question">
+<div class="qno">Q1.</div>
+Differentiate Recursive and Recursively Enumerable Languages.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Computational Theory PYQ Portal 🚀
+
+</footer>
+
+<script>
+
+function searchQuestions(){
+
+let input=document.getElementById('searchInput').value.toLowerCase();
+
+let questions=document.querySelectorAll('.question');
+
+questions.forEach(q=>{
+
+if(q.innerText.toLowerCase().includes(input)){
+q.style.display='block';
+}
+else{
+q.style.display='none';
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>
